@@ -185,6 +185,25 @@ cause issues on some systems.
 
 ## How to Report an Issue
 
-1. Check if the issue is already in this list
-2. Create a [GitHub Issue](https://github.com/Cmajda/ha_cez_distribuce/issues)
-3. Attach diagnostics (Settings → Devices → ČEZ HDO → ⋮ → Download diagnostics)
+Before reporting, check this list and [existing issues](https://github.com/Cmajda/ha_cez_distribuce/issues) to see whether the problem is already known or being discussed.
+
+### Bug or unexpected behavior
+
+1. Open the [bug report form](https://github.com/Cmajda/ha_cez_distribuce/issues/new?template=bug_report.yml).
+2. Include the integration and Home Assistant versions, installation type, expected and actual behavior, and clear reproduction steps.
+3. [Enable debug logging](User-Guide-EN#-debug-logging), reproduce the problem, and disable logging. Home Assistant will offer a log file for download; attach it to the issue.
+4. [Export diagnostics](User-Guide-EN#diagnostics) and attach the downloaded JSON file.
+
+Diagnostics masks known sensitive values, but review all attachments before
+submitting and remove any personal information, credentials, or tokens that may be present.
+
+### Improvement request
+
+For a new idea or change, use the [feature request form](https://github.com/Cmajda/ha_cez_distribuce/issues/new?template=feature_request.yml).
+Describe the situation or problem, the outcome you would like, and any
+alternatives you have considered.
+
+### Usage question
+
+For questions about setup or use, use the [question form](https://github.com/Cmajda/ha_cez_distribuce/issues/new?template=question.yml)
+or [GitHub Discussions](https://github.com/Cmajda/ha_cez_distribuce/discussions).

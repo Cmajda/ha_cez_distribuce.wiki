@@ -185,6 +185,25 @@ způsobovat problémy v některých systémech.
 
 ## Jak nahlásit problém
 
-1. Zkontrolujte, zda problém již není v tomto seznamu
-2. Vytvořte [GitHub Issue](https://github.com/Cmajda/ha_cez_distribuce/issues)
-3. Přiložte diagnostiku (Nastavení → Zařízení → ČEZ HDO → ⋮ → Stáhnout diagnostiku)
+Než problém nahlásíte, zkontrolujte tento seznam a [existující issues](https://github.com/Cmajda/ha_cez_distribuce/issues), zda už se neřeší.
+
+### Chyba nebo neočekávané chování
+
+1. Otevřete [formulář pro nahlášení chyby](https://github.com/Cmajda/ha_cez_distribuce/issues/new?template=bug_report.yml).
+2. Uveďte verzi integrace a Home Assistantu, typ instalace, očekávané a skutečné chování a přesné kroky k reprodukci.
+3. [Zapněte debug logování](User-Guide-CS#-debug-logování), zopakujte problém a logování vypněte. Home Assistant nabídne soubor s logy ke stažení; přiložte ho k issue.
+4. [Exportujte diagnostiku](User-Guide-CS#diagnostika) a přiložte stažený JSON.
+
+Diagnostika maskuje známé citlivé údaje, přesto před odesláním zkontrolujte
+přiložené soubory a odstraňte případné osobní údaje, přístupové údaje nebo tokeny.
+
+### Návrh vylepšení
+
+Pro nový nápad nebo změnu použijte [formulář pro návrh vylepšení](https://github.com/Cmajda/ha_cez_distribuce/issues/new?template=feature_request.yml).
+Popište situaci nebo problém, kterému čelíte, jaký výsledek očekáváte a případně
+jaké alternativy jste zvažovali.
+
+### Dotaz k použití
+
+Pro dotaz k nastavení nebo použití integrace použijte [formulář pro dotaz](https://github.com/Cmajda/ha_cez_distribuce/issues/new?template=question.yml)
+nebo [GitHub Discussions](https://github.com/Cmajda/ha_cez_distribuce/discussions).
