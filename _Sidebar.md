@@ -21,4 +21,4 @@
 - [Known issues](Known-Issues-EN)
 - [Release notes](Release-Notes-EN)
 
-[Main repository](https://github.com/Cmajda/ha_cez_distribuce)
+[Main repository and source](https://github.com/Cmajda/ha_cez_distribuce)

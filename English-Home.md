@@ -25,4 +25,4 @@ For setup, pricing, and card details, see the [user guide](User-Guide-EN).
 
 ## Project
 
-[Source code and issue tracker](https://github.com/Cmajda/ha_cez_distribuce)
+[Source code and issue tracker](https://github.com/Cmajda/ha_cez_distribuce).
