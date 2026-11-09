@@ -206,7 +206,8 @@ The card will be displayed on the selected dashboard.
 
 ## 📦 Created Entities
 
-The integration creates the following entities:
+The integration creates the following entities. See the [entity reference](Entities-EN)
+for more detail about values, states, and attributes.
 
 ### Binary Sensors
 
@@ -367,6 +368,82 @@ The card includes a 7-day HDO schedule visualization:
 - **Orange blocks** – high tariff (VT)
 - **Timeline** – 0:00 to 24:00
 - **Tooltip** – exact times when hovering over a block
+
+## 🤖 Tariff-based automations
+
+The binary sensor `binary_sensor.cez_hdo_lowtariffactive_SUFFIX` is `on` while
+the low tariff is active and `off` otherwise. Replace `SUFFIX` with your entity
+suffix.
+
+### Water heater
+
+This example turns the water heater on during the low tariff and off outside
+that period. It also synchronizes the device with the current tariff when HA
+starts.
+
+```yaml
+alias: Water heater based on tariff
+triggers:
+  - trigger: state
+    entity_id: binary_sensor.cez_hdo_lowtariffactive_SUFFIX
+  - trigger: homeassistant
+    event: start
+actions:
+  - choose:
+      - conditions:
+          - condition: state
+            entity_id: binary_sensor.cez_hdo_lowtariffactive_SUFFIX
+            state: "on"
+        sequence:
+          - action: switch.turn_on
+            target:
+              entity_id: switch.water_heater
+      - conditions:
+          - condition: state
+            entity_id: binary_sensor.cez_hdo_lowtariffactive_SUFFIX
+            state: "off"
+        sequence:
+          - action: switch.turn_off
+            target:
+              entity_id: switch.water_heater
+mode: single
+```
+
+### Indicator light
+
+The same logic can control a light that indicates when the low tariff is active:
+
+```yaml
+alias: Low tariff indicator
+triggers:
+  - trigger: state
+    entity_id: binary_sensor.cez_hdo_lowtariffactive_SUFFIX
+  - trigger: homeassistant
+    event: start
+actions:
+  - choose:
+      - conditions:
+          - condition: state
+            entity_id: binary_sensor.cez_hdo_lowtariffactive_SUFFIX
+            state: "on"
+        sequence:
+          - action: light.turn_on
+            target:
+              entity_id: light.tariff_indicator
+      - conditions:
+          - condition: state
+            entity_id: binary_sensor.cez_hdo_lowtariffactive_SUFFIX
+            state: "off"
+        sequence:
+          - action: light.turn_off
+            target:
+              entity_id: light.tariff_indicator
+mode: single
+```
+
+Replace `switch.water_heater`, `light.tariff_indicator`, and `SUFFIX` with your
+actual entity IDs. Check that the switching device is rated for the water
+heater's load and retain its built-in thermostat and safety protections.
 
 ---
 

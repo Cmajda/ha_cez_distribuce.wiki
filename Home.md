@@ -8,6 +8,7 @@ obnovování dat a Lovelace kartu.
 ## Rychlé odkazy
 
 - [Uživatelský návod](User-Guide-CS)
+- [Katalog entit](Entities-CS)
 - [Průvodce upgradem](Upgrade-Guide-CS)
 - [Známé problémy](Known-Issues-CS)
 - [Dostupné služby](Service-Guide-CS)

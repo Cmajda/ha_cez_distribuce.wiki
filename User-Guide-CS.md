@@ -204,7 +204,8 @@ Karta bude zobrazena na vybraném dashboardu.
 
 ## 📦 Vytvářené entity
 
-Integrace vytváří následující entity:
+Integrace vytváří následující entity. Podrobnější popis hodnot, stavů a atributů
+najdete v [katalogu entit](Entities-CS).
 
 ### Binary sensors
 
@@ -364,6 +365,80 @@ Karta obsahuje vizualizaci 7denního HDO rozvrhu:
 - **Oranžové bloky** – vysoký tarif (VT)
 - **Časová osa** – 0:00 až 24:00
 - **Tooltip** – přesné časy při najetí myší na blok
+
+## 🤖 Automatizace podle tarifu
+
+Binární senzor `binary_sensor.cez_hdo_lowtariffactive_SUFFIX` má stav `on`, když
+je aktivní nízký tarif, a `off` mimo něj. Nahraďte `SUFFIX` příponou svých entit.
+
+### Ohřev vody
+
+Příklad zapne ohřívač při nízkém tarifu a vypne ho mimo něj. Při startu HA se
+stav zařízení také srovná s aktuálním tarifem.
+
+```yaml
+alias: Ohřev vody podle tarifu
+triggers:
+  - trigger: state
+    entity_id: binary_sensor.cez_hdo_lowtariffactive_SUFFIX
+  - trigger: homeassistant
+    event: start
+actions:
+  - choose:
+      - conditions:
+          - condition: state
+            entity_id: binary_sensor.cez_hdo_lowtariffactive_SUFFIX
+            state: "on"
+        sequence:
+          - action: switch.turn_on
+            target:
+              entity_id: switch.ohrev_vody
+      - conditions:
+          - condition: state
+            entity_id: binary_sensor.cez_hdo_lowtariffactive_SUFFIX
+            state: "off"
+        sequence:
+          - action: switch.turn_off
+            target:
+              entity_id: switch.ohrev_vody
+mode: single
+```
+
+### Kontrolní žárovka
+
+Stejnou logiku lze použít pro žárovku, která svítí během nízkého tarifu:
+
+```yaml
+alias: Indikace nízkého tarifu
+triggers:
+  - trigger: state
+    entity_id: binary_sensor.cez_hdo_lowtariffactive_SUFFIX
+  - trigger: homeassistant
+    event: start
+actions:
+  - choose:
+      - conditions:
+          - condition: state
+            entity_id: binary_sensor.cez_hdo_lowtariffactive_SUFFIX
+            state: "on"
+        sequence:
+          - action: light.turn_on
+            target:
+              entity_id: light.indikator_tarifu
+      - conditions:
+          - condition: state
+            entity_id: binary_sensor.cez_hdo_lowtariffactive_SUFFIX
+            state: "off"
+        sequence:
+          - action: light.turn_off
+            target:
+              entity_id: light.indikator_tarifu
+mode: single
+```
+
+Nahraďte `switch.ohrev_vody`, `light.indikator_tarifu` a příponu `SUFFIX`
+skutečnými ID svých entit. U ohřívače ověřte, že spínací prvek zvládne jeho
+příkon, a zachovejte vlastní termostat a bezpečnostní ochrany.
 
 ---
 

@@ -6,6 +6,7 @@
 ### Česky
 
 - [Uživatelský návod](User-Guide-CS)
+- [Katalog entit](Entities-CS)
 - [Upgrade guide](Upgrade-Guide-CS)
 - [Dostupné služby](Service-Guide-CS)
 - [Vývojářský návod](Developer-Guide-CS)
@@ -15,6 +16,7 @@
 ### English
 
 - [User guide](User-Guide-EN)
+- [Entity reference](Entities-EN)
 - [Upgrade guide](Upgrade-Guide-EN)
 - [Available services](Service-Guide-EN)
 - [Developer guide](Developer-Guide-EN)

@@ -8,6 +8,7 @@ tariff sensors, data refresh, and a Lovelace card.
 ## Quick links
 
 - [User guide](User-Guide-EN)
+- [Entity reference](Entities-EN)
 - [Upgrade guide](Upgrade-Guide-EN)
 - [Known issues](Known-Issues-EN)
 - [Available services](Service-Guide-EN)
