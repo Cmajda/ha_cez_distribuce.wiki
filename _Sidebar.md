@@ -1,7 +1,7 @@
 ## ČEZ HDO
 
-[Home](Home)
-- [English home](Home-EN)
+- [Domů (CZ)](Home)
+- [Home (EN)](English-Home)
 
 ### Česky
 

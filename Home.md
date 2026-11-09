@@ -1,26 +1,26 @@
-# ČEZ HDO pro Home Assistant
+## ČEZ HDO pro Home Assistant
 
 Komunitní integrace pro HDO rozvrhy ČEZ Distribuce. Poskytuje senzory tarifů,
 obnovování dat a Lovelace kartu.
 
-**English:** [English home page](Home-EN)
+**English:** [English home page](English-Home)
 
-## Dokumentace
+## Rychlé odkazy
 
 - [Uživatelský návod](User-Guide-CS)
 - [Průvodce upgradem](Upgrade-Guide-CS)
+- [Známé problémy](Known-Issues-CS)
 - [Dostupné služby](Service-Guide-CS)
 - [Vývojářský návod](Developer-Guide-CS)
-- [Známé problémy](Known-Issues-CS)
 - [Poznámky k vydání](Release-Notes-CS)
 
 ## Instalace
 
-Nainstalujte **ČEZ HDO** přes HACS a restartujte Home Assistant. Poté přidejte
-integraci přes **Nastavení → Zařízení a služby → Přidat integraci** a projděte
-průvodcem pro zadání EANu, ověření CAPTCHA, výběr signálu a nastavení cen.
+1. Nainstalujte **ČEZ HDO** přes HACS a restartujte Home Assistant.
+2. Otevřete **Nastavení → Zařízení a služby → Přidat integraci**.
+3. Vyhledejte **ČEZ HDO** a projděte průvodcem zadání EANu, CAPTCHA, signálu a cen.
 
-Podrobnosti najdete v [uživatelském návodu](User-Guide-CS).
+Podrobnosti o instalaci, cenách a kartě najdete v [uživatelském návodu](User-Guide-CS).
 
 ## Projekt
 
