@@ -75,7 +75,8 @@ To verify access to the ČEZ Distribuce API, you need to enter the **CAPTCHA cod
 3. Click **Submit**
 
 > **⚠️ Important:** If you enter the wrong code, a new CAPTCHA image will be displayed.
-> Data from the API is valid for **6 days**. Automatic refresh will try to renew it; you can also renew it at any time using **Manually refresh** on the ČEZ HDO card.
+> Data from the API is valid for **6 days**. Automatic refresh will try to renew it; you can also renew it at any time
+ using **Manually refresh** on the ČEZ HDO card.
 
 ### Step 3: Select Signal
 
@@ -129,7 +130,8 @@ Enter electricity prices for low and high tariff.
 | **Use NT/VT price from entity** | Use the selected sensor or helper instead of the fixed price |
 | **NT/VT price sensor or number helper** | Optional price source; used only when its toggle is enabled |
 
-You can find prices on your invoice or in the price list from your electricity provider. These prices are used for cost calculations in the card and for integration with Energy Dashboard.
+You can find prices on your invoice or in the price list from your electricity provider. These prices are used
+ for cost calculations in the card and for integration with Energy Dashboard.
 
 Click **Submit**.
 
@@ -171,7 +173,8 @@ The card editor will open with configuration options.
 
 ![Card settings](images/en/add_card_2.png)
 
-> **Tip:** If this is your first (or only) EAN, the card will automatically populate all entities. Prices entered during integration configuration will be automatically loaded.
+> **Tip:** If this is your first (or only) EAN, the card will automatically populate all entities. Prices entered during
+ integration configuration will be automatically loaded.
 
 #### Card Configuration Options
 
@@ -189,7 +192,8 @@ The card editor will open with configuration options.
 
 #### Entity Selection
 
-The card automatically detects ČEZ HDO entities. If you have **multiple integration instances** (multiple EANs or multiple signals for one EAN), you need to correctly set the entities:
+The card automatically detects ČEZ HDO entities. If you have **multiple integration instances** (multiple EANs or
+ multiple signals for one EAN), you need to correctly set the entities:
 
 1. Expand the **Entities** section
 2. Select the correct entities for your desired EAN/signal
@@ -303,7 +307,8 @@ You can fetch new data at any time, for example before it expires:
 3. Enter the CAPTCHA and load the available signals
 4. Select the desired signal and confirm with **Refresh data**
 
-Automatic refresh remains enabled according to the integration settings. A failed manual refresh does not delete the previously stored data.
+Automatic refresh remains enabled according to the integration settings. A failed manual refresh does not delete the
+previously stored data.
 
 ---
 
@@ -494,7 +499,8 @@ If you need to obtain detailed logs for diagnosing a problem, you can enable deb
 
 ### Step 2: Reproduce the Problem
 
-Perform the steps that lead to the error or incorrect behavior of the integration. The logs will record all integration operations.
+Perform the steps that lead to the error or incorrect behavior of the integration. The logs will record all integration
+operations.
 
 ### Step 3: Disable Debug Logging and Download Logs
 
@@ -507,7 +513,8 @@ Perform the steps that lead to the error or incorrect behavior of the integratio
 
 ### Step 4: Download the Log File
 
-After clicking **Disable**, Home Assistant will automatically generate a file with debug information and prompt you to download it.
+After clicking **Disable**, Home Assistant will automatically generate a file with debug information and prompt you to
+download it.
 
 1. Save the downloaded file
 2. Attach this file to your GitHub Issue
